@@ -6,7 +6,15 @@
 
 * 安装
 
-`$ yarn add tb-apps-sdk` 或 `$ npm install tb-apps-sdk`
+```shell
+$ yarn add ts-lib
+$ yarn add tb-apps-sdk
+```
+或
+```shell
+$ npm install ts-lib
+$ npm install tb-apps-sdk
+```
 
 * 使用
 
