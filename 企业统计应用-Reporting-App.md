@@ -4,7 +4,7 @@
 
 ### 1.第三方接入
 
-#### 安装
+* 安装
 
 ```shell
 $ yarn add tb-apps-sdk
