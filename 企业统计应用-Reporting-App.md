@@ -69,7 +69,15 @@ bridge.start({'save': true, 'saveAs': true, ...})
 ```javascript
 {
   type: 'SAVE'
-  payload: {} // 保存的附带信息，默认不传
+  payload: {
+    _id, // 报表id
+    'logo', // 报表缩略图
+    'name', // 报表名称
+    'created', // 报表创建日期
+    'updated', // 报表改动日期
+    '_organizationId', // 报表所属企业id
+    '_featureId' // 报表所属能力id
+  }
 }
 ```
 
@@ -78,7 +86,26 @@ bridge.start({'save': true, 'saveAs': true, ...})
 ```javascript
 {
   type: 'SAVE_AS'
-  payload: {} // 另存为的附带信息，默认不传
+  payload: {
+    _id, // 另存为的新报表id
+    'logo', // 报表缩略图
+    'name', // 报表名称
+    'created', // 报表创建日期
+    'updated', // 报表改动日期
+    '_organizationId', // 报表所属企业id
+    '_featureId' // 报表所属能力id
+  }
+}
+```
+
+* 删除
+
+```javascript
+{
+  type: 'DELETE'
+  payload: {
+    _id, // 报表id
+  }
 }
 ```
 
