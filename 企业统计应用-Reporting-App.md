@@ -45,6 +45,8 @@ bridge.init()
 bridge.start({'save': true, 'saveAs': true, ...})
 ```
 
+-----
+
 **start 参数**
 
 一个对象，格式如下
@@ -57,6 +59,8 @@ bridge.start({'save': true, 'saveAs': true, ...})
   ...
 }
 ```
+
+-----
 
 **推送信息格式**
 
