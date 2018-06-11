@@ -2,13 +2,13 @@
 
 在 teambition 中镶嵌第三方开发的统计报表应用，当用户点击`保存`，`另存为`后，向第三方推送信息
 
-* 第三方接入
+**第三方接入**
 
-**安装**
+* 安装
 
 `$ yarn add tb-apps-sdk` 或 `$ npm install tb-apps-sdk`
 
-**使用**
+* 使用
 
 ```javascript
 // ES6 Modules
@@ -45,7 +45,7 @@ bridge.init()
 bridge.start({'save': true, 'saveAs': true, ...})
 ```
 
-* start 参数
+**start 参数**
 
 一个对象，格式如下
 
@@ -58,9 +58,9 @@ bridge.start({'save': true, 'saveAs': true, ...})
 }
 ```
 
-* 推送信息格式
+**推送信息格式**
 
-**保存**
+* 保存
 
 ```javascript
 {
@@ -69,7 +69,7 @@ bridge.start({'save': true, 'saveAs': true, ...})
 }
 ```
 
-**另存为**
+* 另存为
 
 ```javascript
 {
@@ -78,7 +78,7 @@ bridge.start({'save': true, 'saveAs': true, ...})
 }
 ```
 
-**自定义行为（未完成）**
+* 自定义行为（未完成）
 
 ```javascript
 {
