@@ -2,11 +2,13 @@
 
 此时，**PC 端入口地址** 即为对应的，由第三方开发的报表应用地址，该地址遵循以下规则：
 
-- 在呼起应用时，若需要知道当前点击的 **报表ID**, 入口地址可设置为: `https://domain.com/path/to?reportId=$_id$`
+* 在呼起应用时，若需要知道当前点击的 **报表ID**, 入口地址可设置为: `https://domain.com/path/to?reportId=$_id$`
 
-- **teambition** 内部会解析 `${ 报表字段名 }$` 内的报表字段，如需其他报表字段传入此地址，只需要把对应字段添加到 **query**
+* **teambition** 内部会解析 `${ 报表字段名 }$` 内的报表字段
 
-- 例如：通过 `https://domain.com/path/to?reportId=$_id$&anyName=$_organizationId$` 可由 **anyName** 获得 **企业ID** 字段，支持字段的列表参见下方 **推送信息格式**
+* 如需其他报表字段传入此地址，只需要把对应字段添加到 **query**
+
+* 例如：通过 `https://domain.com/path/to?reportId=$_id$&anyName=$_organizationId$` 可由 **anyName** 获得 **企业ID** 字段，支持字段的列表参见下方 **推送信息格式**
 
 
 在 **Teambition** 中的企业统计应用中，当用户执行 **保存**，**另存为** 等操作后，向第三方程序推送信息
