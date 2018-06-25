@@ -8,7 +8,7 @@
 
 * 如需其他报表字段传入此地址，只需要把对应字段添加到 **query**
 
-* 例如：通过 `https://domain.com/path/to?reportId=$_id$&anyName=$_organizationId$` 可由 **anyName** 获得 **企业ID** 字段，支持字段的列表参见下方 **推送信息格式**
+* 例如：通过 `https://domain.com/path/to?reportId=$_id$&anyName=$_organizationId$` 可由 **anyName** 获得 **企业ID** 字段，支持字段的列表参见下方 **推送信息格式** 的 **payload** 字段
 
 
 在 **Teambition** 中的企业统计应用中，当用户执行 **保存**，**另存为** 等操作后，向第三方程序推送信息
@@ -92,12 +92,12 @@ bridge.start({'save': true, 'saveAs': true, ...})
   type: 'SAVE'
   payload: {
     _id, // 报表id
-    'logo', // 报表缩略图
-    'name', // 报表名称
-    'created', // 报表创建日期
-    'updated', // 报表改动日期
-    '_organizationId', // 报表所属企业id
-    '_featureId' // 报表所属能力id
+    logo, // 报表缩略图
+    name, // 报表名称
+    created, // 报表创建日期
+    updated, // 报表改动日期
+    _organizationId, // 报表所属企业id
+    _featureId // 报表所属能力id
   }
 }
 ```
@@ -109,12 +109,12 @@ bridge.start({'save': true, 'saveAs': true, ...})
   type: 'SAVE_AS'
   payload: {
     _id, // 另存为的新报表id
-    'logo', // 报表缩略图
-    'name', // 报表名称
-    'created', // 报表创建日期
-    'updated', // 报表改动日期
-    '_organizationId', // 报表所属企业id
-    '_featureId' // 报表所属能力id
+    logo, // 报表缩略图
+    name, // 报表名称
+    created, // 报表创建日期
+    updated, // 报表改动日期
+    _organizationId, // 报表所属企业id
+    _featureId // 报表所属能力id
   }
 }
 ```
