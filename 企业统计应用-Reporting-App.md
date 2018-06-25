@@ -1,6 +1,12 @@
-第三方开发者，登录 teambition 的[开发者中心](https://developer.teambition.com/)，在需要配置的应用详情中，选择**应用能力配置**添加**Teambition 能力**的**图表能力**。
-此时，PC 端入口地址即为对应的，由第三方开发的报表地址，该地址遵循以下规则：
-在呼起应用时，若需要知道当前点击的报表ID, 入口地址可设置为: https://domain.com/path/to?reportId=$_id$，teambition 内部会解析`${ 报表字段名 }$`内的报表字段，如需其他报表字段传入此地址，只需要把对应字段添加到 query，例如：通过https://domain.com/path/to?reportId=$_id$&anyName=$_organizationId$ 可由 anyName 获得企业ID字段，支持字段的列表同下面的推送信息格式
+第三方开发者，登录 teambition 的[开发者中心](https://developer.teambition.com/)，在需要配置的 **应用** 详情中，选择 **应用能力配置** 添加 **Teambition 能力** 的 **图表能力**。
+
+此时，**PC 端入口地址** 即为对应的，由第三方开发的报表地址，该地址遵循以下规则：
+
+在呼起应用时，若需要知道当前点击的报表ID, 入口地址可设置为: https://domain.com/path/to?reportId=$_id$
+
+teambition 内部会解析 `${ 报表字段名 }$` 内的报表字段，如需其他报表字段传入此地址，只需要把对应字段添加到 **query**
+
+例如：通过 https://domain.com/path/to?reportId=$_id$&anyName=$_organizationId$ 可由 anyName 获得 企业ID 字段，支持字段的列表同下面的推送信息格式
 
 在 teambition 中镶嵌第三方开发的统计报表应用，当用户点击`保存`，`另存为`后，向第三方推送信息
 
