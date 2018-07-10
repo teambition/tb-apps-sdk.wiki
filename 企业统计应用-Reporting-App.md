@@ -11,6 +11,7 @@
 * 例如：通过 `https://domain.com/path/to?reportId=$_id$&anyName=$_organizationId$` 可由 **anyName** 获得 **企业ID** 字段
 
 * 报表字段
+
 |字段|含义|类型|
 |-|-|-|
 |_id|报表id|string|
