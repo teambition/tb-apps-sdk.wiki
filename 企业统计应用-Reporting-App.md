@@ -12,6 +12,7 @@
 
 * 报表字段
 |字段|含义|类型|
+|-|-|-|
 |_id|报表id|string|
 |logo|报表缩略图|string|
 |name|报表名称|string|
