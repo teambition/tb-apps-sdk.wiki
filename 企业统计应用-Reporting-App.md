@@ -8,7 +8,17 @@
 
 * 如需其他报表字段传入此地址，只需要把对应字段添加到 **query**
 
-* 例如：通过 `https://domain.com/path/to?reportId=$_id$&anyName=$_organizationId$` 可由 **anyName** 获得 **企业ID** 字段，支持字段的列表参见下方 **推送信息格式** 的 **payload** 字段
+* 例如：通过 `https://domain.com/path/to?reportId=$_id$&anyName=$_organizationId$` 可由 **anyName** 获得 **企业ID** 字段
+
+* 报表字段
+|字段|含义|类型
+|_id|报表id|string
+|logo|报表缩略图|string
+|name|报表名称|string
+|created|报表创建日期|ISOstring
+|updated|报表改动日期|ISOstring
+|_organizationId|报表所属企业id|string
+|_featureId|报表所属能力id|string
 
 
 在 **Teambition** 的企业统计应用中，当用户执行 **保存**，**另存为** 等操作后，向第三方程序推送信息
@@ -76,8 +86,12 @@ bridge.start({'save': true, 'saveAs': true, ...})
 {
   'save': true | false, // boolean, 表示是否支持 保存 功能, 默认支持
   'saveAs': true | false, // boolean, 表示是否支持 另存为 功能, 默认支持
-  'custom1': true | false, // 表示是否支持 自定义1 功能（未完成）
-  ...
+  'customOrders': [{  // Array, 自定义命令数组, 默认无自定义命令
+    icon: '...', // string, 表示自定义命令的显示图标名，图标库参考 teambition dls
+    title: '...',  // 必填, string, 表示自定义命令的显示名称，长度超过 4 的部分做省略处理
+    type: '...',  // 必填, string, 表示自定义命令的种类，点击后反应在下面的推送信息中
+    ignores: // 'all' 或 Array<报表字段>, 表示推送信息中忽略的报表字段，默认不忽略；若为 'all' 表示忽略全部字段；若为数组则忽略数组中的字段名
+  }, { ... }, { ... }],
 }
 ```
 
@@ -130,12 +144,12 @@ bridge.start({'save': true, 'saveAs': true, ...})
 }
 ```
 
-* 自定义行为（未完成）
+* 自定义命令
 
 ```javascript
 {
-  type: 'custom'
-  payload: {} // 自定义行为的附带信息
+  type: 'custom' // 用户定义的 type
+  payload: {} // 自定义命令的返回信息
 }
 ```
 
