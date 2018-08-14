@@ -25,6 +25,7 @@
 |updated|报表改动日期|ISOstring|
 |_organizationId|报表所属企业id|string|
 |_featureId|报表所属能力id|string|
+|userId|用户id|string|
 
 -----
 
